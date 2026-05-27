@@ -1,0 +1,29 @@
+Mars Mission Simulator - Mission Summary
+
+transfer type = Hohmann transfer with numerical correction
+integration method = RK4
+gravity sources = Sun, Earth, Mars
+
+initial spacecraft mass = 30000 kg
+final spacecraft mass = 7194.25 kg
+fuel used = 22805.8 kg
+initial available delta-v = 7242.47 m/s
+
+Mars phase = 1.09399 rad
+launch delta-v factor = 1.11
+
+launch delta-v estimate = 3986.62 m/s
+launch delta-v applied = 3986.62 m/s
+Mars capture delta-v estimate = 2439 m/s
+Mars capture delta-v applied = 2439 m/s
+total delta-v applied = 6425.62 m/s
+
+Hohmann transfer time = 258.865 days
+closest Mars approach before capture = 130294 km
+time of closest Mars approach = 368.079 days
+Mars relative speed at closest approach = 573.983 m/s
+maximum Sun distance = 2.28391e+08 km
+
+capture time = 295.842 days
+capture distance from Mars center = 130570 km
+Mars encounter status = captured into Mars orbit
